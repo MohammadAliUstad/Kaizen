@@ -31,21 +31,6 @@ Sign in with email or Google and your habits are saved to your account in the cl
 
 ---
 
-## 📱 Screenshots
-
-<p align="center">
-  <img src="Screenshots/IMG_0336.JPG" alt="Kaizen screenshot" width="32.6%"/>
-  <img src="Screenshots/IMG_0338.JPG" alt="Kaizen screenshot" width="32.6%"/>
-  <img src="Screenshots/IMG_0340.JPG" alt="Kaizen screenshot" width="32.6%"/>
-</p>
-
-<p align="center">
-  <img src="Screenshots/IMG_0342.JPG" alt="Kaizen screenshot" width="32.6%"/>
-  <img src="Screenshots/IMG_0344.JPG" alt="Kaizen screenshot" width="32.6%"/>
-</p>
-
----
-
 ## Technical Architecture
 
 Kaizen follows MVVM with repositories for habits, quotes and the signed-in user.
